@@ -1,8 +1,14 @@
-# Proyecto de Ciencia de Datos
+# 📊 Data Science – Progreso de Estudio
 
-Este proyecto tiene como objetivo registrar mi progreso en el aprendizaje de **Ciencia de Datos**. Aquí se incluyen scripts, ejemplos y ejercicios relacionados con el manejo de datos, el uso de bibliotecas como `pandas`, y la práctica de conceptos fundamentales.
+Este repositorio contiene mi seguimiento y práctica mientras estudio **Ciencia de Datos**. Incluye ejercicios, datasets, notebooks y scripts realizados durante mi formación.
 
-## Estructura del Proyecto
+## ✏️ Sobre mí
+
+¡Hola! Soy **Luca Nivchiscy**.  
+Actualmente estoy estudiando **Ciencia de Datos**, principalmente a través de **DataCamp**, cursos online y práctica autodidacta.  
+Mi objetivo es desarrollar habilidades sólidas en análisis de datos, visualización, estadística y machine learning.
+
+## 📁 Estructura del Repositorio
 
 ```
 ├── .gitignore          # Archivos y carpetas ignorados por Git
@@ -16,20 +22,22 @@ Este proyecto tiene como objetivo registrar mi progreso en el aprendizaje de **C
     └── __pycache__/    # Archivos compilados de Python
 ```
 
-### Dependencias
+## 🧰 Tecnologías y Herramientas
 
-El proyecto utiliza las siguientes bibliotecas y herramientas, especificadas en el archivo `requirements.txt`:
-- `pandas`
-- `numpy`
-- `matplotlib`
-- `seaborn`
-- Entre otras.
+Algunas de las herramientas y librerías que uso en mis prácticas:
 
-## Cómo Usar Este Proyecto
+- **Python**
+- **pandas**
+- **NumPy**
+- **Matplotlib**
+- **Seaborn**
+- **Jupyter Notebook**
 
-1. Clona este repositorio en tu máquina local:
+## 🚀 Cómo usar este proyecto
+
+1. Clona el repositorio:
    ```bash
-   git clone <URL_DEL_REPOSITORIO>
+   git clone https://github.com/LucaNivchiscy/DataScience.git
    ```
 
 2. Instala las dependencias:
@@ -37,13 +45,17 @@ El proyecto utiliza las siguientes bibliotecas y herramientas, especificadas en 
    pip install -r requirements.txt
    ```
 
-## Objetivo
 
-El objetivo principal de este proyecto es desarrollar habilidades prácticas en el manejo de datos y el uso de herramientas clave en Ciencia de Datos. A medida que avance, se agregarán más ejercicios, ejemplos y proyectos.
+## 🎯 Objetivo del repositorio
 
-## Contacto
+Registrar mi progreso en Ciencia de Datos, mantenerme practicando de forma constante y construir una base de proyectos que me permita mejorar mis habilidades y exponer mi avance.
 
-Si tienes sugerencias o comentarios, no dudes en contactarme.
+## 📫 Contacto
+
+Si querés contactarme, podés escribirme a:
+
+📧 lucanivchiscy5@gmail.com
 
 
-¡Gracias por visitar mi proyecto!
+Gracias por darte una vuelta por mi repo.  
+¡Todo comentario, sugerencia o idea es más que bienvenida!
